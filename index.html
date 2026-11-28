@@ -127,7 +127,6 @@
   .consent input:checked + label::before {
     background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 648 552'%3E%3Cpath d='M225.3,517.7L2.1,293.1l68.1-67.7L226,382.3L578.1,35.6l67.4,68.4L225.3,517.7z' fill='%23333333'/%3E%3C/svg%3E");
   }
-  .hp { position: absolute; left: -9999px; }
   button {
     display: block;
     width: 100%;
@@ -183,7 +182,7 @@
         <input type="checkbox" id="consent" name="gdpr" value="1" required>
         <label for="consent">Yes — send me the call link, replays, and emails from Working from the Heart</label>
       </div>
-      <input class="hp" type="text" name="a_password" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="a_password" value="">
       <div id="rc"></div>
       <button type="submit">Get the Replay + Call Link</button>
       <div class="status" id="status" role="status"></div>
@@ -217,7 +216,6 @@
     e.preventDefault();
     if (!form.email.value || !form.email.checkValidity()) { say('Please enter a valid email address.', true); form.email.focus(); return; }
     if (!form.gdpr.checked) { say('Please tick the box to continue.', true); return; }
-    if (form.a_password.value) return;
     if (widgetId === null) { say('Still loading. Please try again in a moment. If this keeps happening, turn off your ad blocker for this page.', true); return; }
     say('');
     btn.disabled = true; btn.textContent = 'Sending…';
