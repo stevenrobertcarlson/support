@@ -19,136 +19,38 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?display=swap&family=Plus+Jakarta+Sans:wght@300;400;500;600;700" rel="stylesheet">
 <style>
-  :root {
-    --teal: #14b8a6;
-    --teal-focus: #1c7c7d;
-    --paper: #f9fbfc;
-    --card: #ffffff;
-    --ink: #333333;
-    --ink-soft: #555555;
-    --ink-deep: #1e293b;
-    --head-teal: #0f4c5c;
-    --line: #b0bec5;
-    --card-radius: 48px;
-    --pill-radius: 32px;
-  }
-  *, *::before, *::after { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; background: var(--paper); }
-  body {
-    margin: 0;
-    min-height: 100vh;
-    font-family: "Plus Jakarta Sans", sans-serif;
-    color: var(--ink);
-    background: linear-gradient(135deg, var(--teal) 0%, var(--paper) 50%) fixed;
-  }
-  .page {
-    padding: 88px 16px 96px;
-    display: flex;
-    justify-content: center;
-  }
-  .card {
-    width: 100%;
-    max-width: 480px;
-    background: var(--card);
-    border-radius: var(--card-radius);
-    padding: 48px;
-    text-align: center;
-  }
-  h1 {
-    margin: 0 0 24px;
-    font-size: clamp(40px, 11vw, 64px);
-    font-weight: 600;
-    line-height: 1.125;
-    letter-spacing: -0.019em;
-    color: var(--head-teal);
-  }
-  .meta {
-    margin: 24px 0;
-    font-size: 24px;
-    font-weight: 400;
-    line-height: 1.375;
-    color: var(--ink-soft);
-  }
-  h2 {
-    margin: 32px 0 24px;
-    font-size: 24px;
-    font-weight: 700;
-    line-height: 1.25;
-    color: var(--ink);
-  }
-  p {
-    margin: 24px 0;
-    font-size: 18px;
-    font-weight: 400;
-    line-height: 1.375;
-  }
-  .fine { font-size: 16px; font-weight: 300; }
-  form { margin: 6px 0; }
-  input[type="email"] {
-    display: block;
-    width: 100%;
-    height: 56px;
-    padding: 0 20px;
-    font: 400 20px/54px "Plus Jakarta Sans", sans-serif;
-    color: var(--ink);
-    background: #fff;
-    border: 1px solid var(--line);
-    border-radius: var(--pill-radius);
-    outline: none;
-  }
-  input[type="email"]::placeholder { color: var(--ink); opacity: .55; }
-  input[type="email"]:focus, .consent input:focus + label::before {
-    border-color: var(--teal-focus);
-    box-shadow: 0 0 0 1px var(--teal-focus);
-  }
-  .consent {
-    margin-top: 24px;
-    display: flex;
-    align-items: center;
-    text-align: left;
-  }
-  .consent input { position: absolute; opacity: 0; width: 1px; height: 1px; }
-  .consent label {
-    display: flex;
-    align-items: center;
-    font-size: 14px;
-    line-height: 1.25;
-    cursor: pointer;
-  }
-  .consent label::before {
-    content: "";
-    flex: 0 0 42px;
-    height: 42px;
-    margin-right: 21px;
-    background: #fff center / 23px auto no-repeat;
-    border: 1px solid var(--line);
-    border-radius: var(--pill-radius);
-  }
-  .consent input:checked + label::before {
-    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 648 552'%3E%3Cpath d='M225.3,517.7L2.1,293.1l68.1-67.7L226,382.3L578.1,35.6l67.4,68.4L225.3,517.7z' fill='%23333333'/%3E%3C/svg%3E");
-  }
-  button {
-    display: block;
-    width: 100%;
-    margin-top: 24px;
-    min-height: 40px;
-    padding: 0 20px;
-    font: 600 22px/40px "Plus Jakarta Sans", sans-serif;
-    color: #fff;
-    background: var(--teal);
-    border: 0;
-    border-radius: 16px;
-    cursor: pointer;
-  }
-  button:disabled { opacity: .7; cursor: default; }
-  button:focus-visible { outline: 2px solid var(--teal-focus); outline-offset: 3px; }
-  .status { margin: 16px 0 0; font-size: 16px; font-weight: 400; }
-  @media (max-width: 520px) {
-    .page { padding: 16px 12px 48px; }
-    .card { padding: 32px 24px; border-radius: 32px; }
-    .meta { font-size: 20px; }
-    button { font-size: 18px; }
-  }
+*,*::before,*::after{box-sizing:border-box}
+html{background:#f9fbfc;-webkit-text-size-adjust:100%}
+body{margin:0;background:#f9fbfc;font-family:"Plus Jakarta Sans",sans-serif;color:#333;line-height:1.5;font-size:18px}
+a{text-decoration:none}
+.bar{max-width:1120px;margin:0 auto;padding:24px 24px 0}
+.bar a{font-weight:700;font-size:20px;color:#0f4c5c;letter-spacing:-0.01em}
+.wrap{max-width:1120px;margin:0 auto;padding:48px 24px 80px;display:flex;flex-wrap:wrap;gap:56px;align-items:center}
+.copy{flex:1 1 440px;min-width:0}
+.kicker{font-size:18px;font-weight:600;letter-spacing:0.03em;color:#1c7c7d}
+h1{margin:12px 0 0;font-size:clamp(44px,6vw,76px);font-weight:600;line-height:1.05;letter-spacing:-0.025em;color:#0f4c5c}
+h2{margin:36px 0 0;font-size:26px;font-weight:700;line-height:1.2;letter-spacing:-0.01em;color:#1e293b}
+.copy .lede{margin:24px 0 0;font-size:clamp(20px,2vw,24px);line-height:1.4;max-width:520px}
+.copy p{margin:14px 0 0;font-size:18px;max-width:520px}
+.strong{font-weight:600;color:#1e293b}
+form{margin-top:32px;display:flex;flex-direction:column;gap:18px;max-width:520px}
+input[type=email]{display:block;width:100%;height:56px;padding:0 24px;font:400 20px "Plus Jakarta Sans",sans-serif;color:#333;border:1px solid #b0bec5;border-radius:32px;background:#fff}
+input[type=email]::placeholder{color:#333;opacity:.55}
+.consent{display:flex;gap:14px;align-items:flex-start}
+.consent input{flex:0 0 24px;width:24px;height:24px;margin:2px 0 0;accent-color:#0f4c5c}
+.consent label{font-size:14px;line-height:1.35;color:#333}
+button{width:100%;min-height:56px;padding:0 24px;font:600 20px "Plus Jakarta Sans",sans-serif;color:#fff;background:#0f4c5c;border:0;border-radius:32px;cursor:pointer}
+button:hover{background:#0b3b47}
+button:disabled{opacity:.7;cursor:default}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid #1c7c7d;outline-offset:3px}
+.status{margin:0;font-size:16px;font-weight:400;min-height:0}
+.copy p.fine{margin:14px 0 0;font-size:16px;font-weight:300;text-align:left}
+.copy p.note{margin:28px 0 0;font-size:14px;font-weight:300;color:#555}
+.panel{flex:1 1 400px;min-width:0;border-radius:48px;background:linear-gradient(135deg,#14b8a6 0%,#f9fbfc 100%);padding:20px}
+.panel .media{position:relative;border-radius:32px;overflow:hidden}
+.panel img{width:100%;height:auto;display:block;object-fit:cover}
+.play{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:42px;background:rgba(15,76,92,0.88);display:flex;align-items:center;justify-content:center}
+@media (max-width:520px){.wrap{padding:32px 20px 56px;gap:36px}.panel{padding:12px;border-radius:32px}.panel .media{border-radius:24px}}
 </style>
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FMD4VX3XDJ"></script>
@@ -166,31 +68,28 @@
 </script>
 </head>
 <body>
-<main class="page">
-  <div class="card">
-    <h1>A Weekly Return to Presence</h1>
-    <p class="meta">Live support call • Fridays 9am Pacific • Come as you are</p>
-    <p>A live, human-led space to slow down, notice what's here, and let go.</p>
-    <p>Each call opens with a group release, followed by individual support, questions, sharing gains, or quiet listening.</p>
-    <p>No performance. No fixing.</p>
-    <p>A place to land.</p>
-    <h2>Get the replay and the weekly live call</h2>
-
-    <form id="optin" method="post" action="https://sendfox.com/form/3zp5j6/1gkde2" novalidate>
-      <input type="email" name="email" placeholder="Email" required autocomplete="email">
-      <div class="consent">
-        <input type="checkbox" id="consent" name="gdpr" value="1" required>
-        <label for="consent">Yes — send me the call link, replays, and emails from Working from the Heart</label>
-      </div>
-      <input type="hidden" name="a_password" value="">
-      <div id="rc"></div>
-      <button type="submit">Get the Replay + Call Link</button>
-      <div class="status" id="status" role="status"></div>
-    </form>
-
-    <p class="fine">Free to join. No credit card, unsubscribe anytime.</p>
-    <p class="fine">Note: This page uses a basic analytics pixel. I run simple retargeting — nothing invasive. I might say hello again. Gently.</p>
-  </div>
+<header class="bar"><a href="https://workingfromtheheart.com">Working from the Heart</a></header>
+<main class="wrap">
+<div class="copy">
+<h1>A Weekly Return to Presence</h1>
+<div class="kicker" style="margin-top:20px">Live support call • Fridays 9am Pacific • Come as you are</div>
+<p class="lede">A live, human-led space to slow down, notice what's here, and let go.</p>
+<p>Each call opens with a group release, followed by individual support, questions, sharing gains, or quiet listening.</p>
+<p class="strong" style="margin-top:14px">No performance. No fixing.</p>
+<p class="strong" style="margin-top:2px">A place to land.</p>
+<h2>Get the replay and the weekly live call</h2>
+<form id="optin" method="post" action="https://sendfox.com/form/3zp5j6/1gkde2" novalidate>
+<input type="email" name="email" placeholder="Email" required autocomplete="email" aria-label="Email">
+<div class="consent"><input type="checkbox" id="consent" name="gdpr" value="1" required><label for="consent">Yes — send me the call link, replays, and emails from Working from the Heart</label></div>
+<input type="hidden" name="a_password" value="">
+<div id="rc"></div>
+<button type="submit">Get the Replay + Call Link</button>
+<div class="status" id="status" role="status"></div>
+</form>
+<p class="fine" style="text-align:center">Free to join. No credit card, unsubscribe anytime.</p>
+<p class="note">Note: This page uses a basic analytics pixel. I run simple retargeting — nothing invasive. I might say hello again. Gently.</p>
+</div>
+<div class="panel"><div class="media"><img src="assets/images/call-hero.jpg" width="1536" height="1024" alt="Weekly Live Call, 11 December 2026: Stuck in a Life You Can't Leave"></div></div>
 </main>
 <script>
   // Form posts to the SendFox "The Free Support Call" form (list: Pulse). Invisible reCAPTCHA, as on SendFox's own form.
